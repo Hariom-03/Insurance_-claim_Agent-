@@ -1,0 +1,47 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM DOCUMENT
+============================================================
+CLAIM ID: CLM-2024-002
+DATE SUBMITTED: 2024-03-20
+
+--- POLICY INFORMATION ---
+Policy Number: POL-AUTO-334821
+Policyholder Name: Angela T. Brooks
+Policy Effective Date: 2024-01-01
+Policy Expiration Date: 2025-01-01
+
+--- INCIDENT INFORMATION ---
+Date of Incident: 2024-03-18
+Time of Incident: 08:15
+Location: Parking Lot, Westfield Mall, Los Angeles, CA 90001
+Description: The insured vehicle was found damaged in a parking lot upon returning from shopping.
+The claimant reports the damage appears staged. The damage pattern is inconsistent with the
+reported mechanism. Additionally, a witness claims the car was not damaged when parked.
+The circumstances appear inconsistent with the claimant's account.
+
+--- INVOLVED PARTIES ---
+Claimant Name: Angela T. Brooks
+Claimant Address: 711 Sunset Blvd, Los Angeles, CA 90028
+Claimant Phone: (323) 555-0147
+Claimant Email: angela.brooks@email.com
+
+Third Party Name: Unknown
+Third Party Address: N/A
+Third Party Phone: N/A
+Third Party Insurance: N/A
+
+--- ASSET DETAILS ---
+Asset Type: Automobile
+Asset ID (VIN): 2T1BURHE0JC035682
+Year/Make/Model: 2018 Toyota Camry SE
+License Plate: CA-8KJL902
+Estimated Damage: $32,000
+
+--- OTHER FIELDS ---
+Claim Type: Property Damage
+Attachments: Photos (8 images), Mall Security Camera Request (Pending)
+Initial Estimate: $32,000
+
+--- REPORTED BY ---
+Agent Name: Maria L. Santos
+Agency: Pacific Coast Insurance Group
+============================================================

@@ -1,0 +1,46 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM DOCUMENT
+============================================================
+CLAIM ID: CLM-2024-005
+DATE SUBMITTED: 2024-04-01
+
+--- POLICY INFORMATION ---
+Policy Number: POL-AUTO-991043
+Policyholder Name: Marcus A. Johnson
+Policy Effective Date: 2024-02-15
+Policy Expiration Date: 2025-02-15
+
+--- INCIDENT INFORMATION ---
+Date of Incident: 2024-03-30
+Time of Incident: 11:20
+Location: Oak Street & 5th Avenue, Chicago, IL 60601
+Description: The insured vehicle was involved in a minor fender-bender at a four-way stop.
+The other driver ran the stop sign and struck the front-left corner of the insured vehicle.
+Minor cosmetic damage only. Both parties exchanged information. No injuries reported.
+
+--- INVOLVED PARTIES ---
+Claimant Name: Marcus A. Johnson
+Claimant Address: 340 N. Michigan Ave, Chicago, IL 60601
+Claimant Phone: (312) 555-0472
+Claimant Email: marcus.johnson@email.com
+
+Third Party Name: Rachel E. Kim
+Third Party Address: 19 W. Wacker Dr, Chicago, IL 60606
+Third Party Phone: (312) 555-0891
+Third Party Insurance: Progressive Insurance, Policy #PR-998271
+
+--- ASSET DETAILS ---
+Asset Type: Automobile
+Asset ID (VIN): 5NPE34AF8FH002395
+Year/Make/Model: 2022 Hyundai Sonata Limited
+License Plate: IL-MJ3392
+Estimated Damage: $5,200
+
+--- OTHER FIELDS ---
+Claim Type: Property Damage
+Attachments: Photos (6 images), Third Party Contact Info Sheet
+Initial Estimate: $5,200
+
+--- REPORTED BY ---
+Agent Name: Sandra L. Nguyen
+Agency: Midwest Insurance Associates
+============================================================

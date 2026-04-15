@@ -1,0 +1,45 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM DOCUMENT
+============================================================
+CLAIM ID: CLM-2024-003
+DATE SUBMITTED: 2024-03-22
+
+--- POLICY INFORMATION ---
+Policy Number: POL-AUTO-556921
+Policyholder Name: Kevin D. Patel
+Policy Effective Date: 2023-09-15
+Policy Expiration Date: 2024-09-15
+
+--- INCIDENT INFORMATION ---
+Date of Incident: 2024-03-21
+Time of Incident: 22:45
+Location: Highway 101, San Francisco, CA 94105
+Description: The insured vehicle collided with a guard rail at high speed after swerving to avoid
+a deer on the road. The airbags deployed. The claimant sustained neck and back injuries and was
+transported to SF General Hospital via ambulance. The vehicle is considered a total loss.
+
+--- INVOLVED PARTIES ---
+Claimant Name: Kevin D. Patel
+Claimant Address: 55 Ocean Avenue, San Francisco, CA 94112
+Claimant Phone: (415) 555-0293
+Claimant Email: kevin.patel@email.com
+
+Third Party Name: N/A
+Third Party Address: N/A
+Third Party Phone: N/A
+
+--- ASSET DETAILS ---
+Asset Type: Automobile
+Asset ID (VIN): 3VWFE21C04M000001
+Year/Make/Model: 2020 Ford Mustang GT
+License Plate: CA-7RXM440
+Estimated Damage: $45,000
+
+--- OTHER FIELDS ---
+Claim Type: Injury
+Attachments: Medical Report from SF General Hospital, Police Report #SFP-2024-0321, Photos (5 images)
+Initial Estimate: $45,000
+
+--- REPORTED BY ---
+Agent Name: Priya N. Kapoor
+Agency: Golden Gate Insurance LLC
+============================================================

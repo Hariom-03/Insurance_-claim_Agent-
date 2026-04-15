@@ -1,0 +1,50 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM DOCUMENT
+============================================================
+CLAIM ID: CLM-2024-001
+DATE SUBMITTED: 2024-03-15
+
+--- POLICY INFORMATION ---
+Policy Number: POL-AUTO-789456
+Policyholder Name: James R. Mitchell
+Policy Effective Date: 2023-06-01
+Policy Expiration Date: 2024-05-31
+
+--- INCIDENT INFORMATION ---
+Date of Incident: 2024-03-14
+Time of Incident: 14:35
+Location: Interstate 95, Exit 22, Hartford, CT
+Description: The insured vehicle was rear-ended by a third-party vehicle while stopped at a traffic
+signal. The impact caused significant damage to the rear bumper, trunk, and taillights. No airbags
+deployed. The insured was alone in the vehicle at the time of the accident.
+
+--- INVOLVED PARTIES ---
+Claimant Name: James R. Mitchell
+Claimant Address: 142 Maple Street, Hartford, CT 06103
+Claimant Phone: (860) 555-0192
+Claimant Email: james.mitchell@email.com
+
+Third Party Name: Susan K. Fowler
+Third Party Address: 88 Elm Drive, New Haven, CT 06510
+Third Party Phone: (203) 555-0341
+Third Party Insurance: AllState Insurance, Policy #AS-112233
+
+--- ASSET DETAILS ---
+Asset Type: Automobile
+Asset ID (VIN): 1HGBH41JXMN109186
+Year/Make/Model: 2021 Honda Accord EX
+License Plate: CT-XYZ-4819
+Estimated Damage: $18,500
+
+--- OTHER FIELDS ---
+Claim Type: Property Damage
+Attachments: Police Report #CR-2024-0314, Photos (12 images), Repair Estimate from AutoPro Body Shop
+Initial Estimate: $18,500
+
+--- WITNESS INFORMATION ---
+Witness Name: David L. Carlton
+Witness Phone: (860) 555-0788
+
+--- REPORTED BY ---
+Agent Name: Robert A. Hughes
+Agency: Northeast Insurance Brokers
+============================================================
